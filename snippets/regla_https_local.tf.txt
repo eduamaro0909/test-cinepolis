@@ -1,0 +1,8 @@
+resource "terraform_data" "regla_https_demo" {
+  input = {
+    protocol = "tcp"
+    port     = 443
+    source   = "192.0.2.10/32"
+    purpose  = "RFC-DEMO"
+  }
+}
