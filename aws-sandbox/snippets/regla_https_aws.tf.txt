@@ -1,0 +1,8 @@
+resource "aws_vpc_security_group_ingress_rule" "workshop_https" {
+  security_group_id = var.security_group_id
+  cidr_ipv4         = "192.0.2.10/32"
+  ip_protocol       = "tcp"
+  from_port         = 443
+  to_port           = 443
+  description       = "RFC-DEMO - HTTPS workshop"
+}

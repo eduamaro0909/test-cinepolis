@@ -1,0 +1,4 @@
+# Copia este archivo como sandbox.tfvars (queda fuera de Git por el .gitignore)
+# y reemplaza los valores por los de la cuenta de pruebas.
+region            = "us-east-1"
+security_group_id = "sg-REEMPLAZAR"
